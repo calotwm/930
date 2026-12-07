@@ -1,39 +1,243 @@
-Promiedos 2026-10-19: +61 goles de 38 jugadores desde 2026-10-16.
-- Andres Vombergar (Aldosivi, liga-profesional): +1
-- Miguel Merentiel (Boca Juniors, liga-profesional): +1
-- Allan Wlk (Lanús, liga-profesional): +1
-- Jose Florentín (Independiente Rivadavia, liga-profesional): +1
-- Tomás Galván (River Plate, liga-profesional): +1
-- Angel Correa (River Plate, liga-profesional): +1
+Promiedos 2026-12-07: +908 goles de 242 jugadores desde 2026-10-19.
+- Ronaldo Martínez (Vélez Sarsfield, liga-profesional): +5
+- Agustin Modica (Gimnasia y Esgrima, liga-profesional): +10
+- Angel Correa (River Plate, liga-profesional): +5
+- Cristian Tarragona (Unión, liga-profesional): +9
+- Junior Marabel (Sarmiento, liga-profesional): +8
+- Andres Vombergar (Aldosivi, liga-profesional): +2
+- Jordy Caicedo (Huracán, liga-profesional): +1
+- Ángel Di María (Rosario Central, liga-profesional): +2
 - Gastón Ávila (Rosario Central, liga-profesional): +3
-- Leonel Flores (Boca Juniors, liga-profesional): +1
-- Maximiliano Meza (Independiente, liga-profesional): +1
-- Thiago Almada (River Plate, liga-profesional): +1
-- Edwuin Cetré (Estudiantes de La Plata, liga-profesional): +1
-- Gabriel Alanís (Estudiantes RC, liga-profesional): +2
-- Jeremías Lázaro (Instituto, liga-profesional): +2
-- Julián Fernández (Rosario Central, liga-profesional): +2
-- Matías Fernández (Independiente Rivadavia, liga-profesional): +2
-- Matías Giménez (Argentinos Juniors, liga-profesional): +2
-- Ramiro Ruiz (Atlético Tucumán, liga-profesional): +2
-- Thiago Silvero (Vélez Sarsfield, liga-profesional): +2
-- Ibrahim Hesar (Estudiantes RC, liga-profesional): +2
-- Martín Pino (Godoy Cruz, primera-nacional): +3
-- Ignacio Lago (Colón, primera-nacional): +1
-- Nazareno Funez (San Martín San Juan, primera-nacional): +1
-- Lautaro Parisi (Ferro Carril Oeste, primera-nacional): +1
-- Guillermo Sánchez (Ciudad De Bolivar, primera-nacional): +1
+- Jose Florentín (Independiente Rivadavia, liga-profesional): +2
+- Miguel Merentiel (Boca Juniors, liga-profesional): +1
+- Agustín Auzmendi (Gimnasia y Esgrima La Plata, liga-profesional): +6
+- Maximiliano Meza (Independiente, liga-profesional): +3
+- Leandro Fernandez (Defensa y Justicia, liga-profesional): +2
+- Lucas Passerini (Belgrano, liga-profesional): +2
+- Michael Santos (Central Córdoba, liga-profesional): +5
+- Bruno Sepúlveda (Platense, liga-profesional): +1
+- Thiago Almada (River Plate, liga-profesional): +2
+- Enner Valencia (Boca Juniors, liga-profesional): +2
+- Facundo Suárez (Instituto, liga-profesional): +4
+- Jáminton Campaz (Rosario Central, liga-profesional): +1
+- Jerónimo Domina (Tigre, liga-profesional): +1
+- Julian Mavilla (Sarmiento, liga-profesional): +4
+- Nacho Fernández (Gimnasia y Esgrima La Plata, liga-profesional): +4
+- Nicolas Orsini (Barracas Central, liga-profesional): +2
+- Norberto Briasco (Barracas Central, liga-profesional): +2
+- Santiago Montiel (Independiente, liga-profesional): +1
+- Agustín Álvarez (Talleres, liga-profesional): +4
+- Gonzalo Montiel (River Plate, liga-profesional): +1
+- Walter Mazzantti (Newell's Old Boys, liga-profesional): +4
+- Adrian Martinez (Racing Club, liga-profesional): +1
+- Agustín Colazo (Gimnasia y Esgrima La Plata, liga-profesional): +3
+- Alex Luna (Instituto, liga-profesional): +1
+- Alexander Díaz (Deportivo Riestra, liga-profesional): +1
+- Diego Porcel (Argentinos Juniors, liga-profesional): +1
+- Eric Ramírez (Unión, liga-profesional): +3
+- Fabricio Pérez (Estudiantes de La Plata, liga-profesional): +1
+- Facundo Lencioni (Gimnasia y Esgrima, liga-profesional): +3
+- Gabriel Alanís (Estudiantes, liga-profesional): +3
+- Guido Carrillo (Estudiantes de La Plata, liga-profesional): +1
+- Guido Mainero (Platense, liga-profesional): +1
+- Juan Gutiérrez (Defensa y Justicia, liga-profesional): +1
+- Julián Fernández (Rosario Central, liga-profesional): +1
+- Lautaro Gómez (Banfield, liga-profesional): +1
+- Leonel Mosevich (Instituto, liga-profesional): +1
+- Lucas Menossi (Unión, liga-profesional): +3
+- Matías Giménez (Argentinos Juniors, liga-profesional): +1
+- Nicolás Fernández (Belgrano, liga-profesional): +1
+- Nicolas Retamar (Platense, liga-profesional): +1
+- Oscar Cortés (Huracán, liga-profesional): +1
+- Ramiro Hernandes (Belgrano, liga-profesional): +1
+- Ramiro Ruiz (Atlético Tucumán, liga-profesional): +1
+- Rodrigo Auzmendi (San Lorenzo, liga-profesional): +1
+- Valentín Depietri (Talleres, liga-profesional): +3
+- Ibrahim Hesar (Estudiantes, liga-profesional): +3
+- Jeremías Lázaro (Instituto, liga-profesional): +1
+- Leonardo Sequeira (Central Córdoba, liga-profesional): +3
+- Iván Tapia (Barracas Central, liga-profesional): +3
+- Adrián Balboa (Banfield, liga-profesional): +2
+- Alexander Machado (Banfield, liga-profesional): +2
+- Alexis Cuello (San Lorenzo, liga-profesional): +2
+- Carlos Izquierdoz (Lanús, liga-profesional): +2
+- Emanuel Coronel (Rosario Central, liga-profesional): +2
+- Enzo Copetti (Rosario Central, liga-profesional): +2
+- Germán Conti (Gimnasia y Esgrima La Plata, liga-profesional): +2
+- Jonathan Herrera (Sarmiento, liga-profesional): +2
+- Juan Gabriel Rodriguez (Atlético Tucumán, liga-profesional): +2
+- Marcelo Estigarribia (Unión, liga-profesional): +2
+- Matias Pellegrini (Vélez Sarsfield, liga-profesional): +2
+- Matías Tissera (Instituto, liga-profesional): +2
+- Mauricio Martínez (Sarmiento, liga-profesional): +2
+- Sebastián Driussi (River Plate, liga-profesional): +2
+- Sebastián Prieto (Argentinos Juniors, liga-profesional): +2
+- Victor Cuesta (Platense, liga-profesional): +2
+- Alexis Canelo (Atlético Tucumán, liga-profesional): +2
+- Eduardo Salvio (Lanús, liga-profesional): +2
+- Marcelo Torres (Gimnasia y Esgrima La Plata, liga-profesional): +2
+- Martín Pino (Godoy Cruz, primera-nacional): +4
+- Luis Silba (Deportivo Madryn, primera-nacional): +4
+- Ignacio Lago (Colón, primera-nacional): +3
+- Nazareno Funez (San Martín San Juan, primera-nacional): +2
+- Pablo Chavarria (Racing de Córdoba, primera-nacional): +2
+- Gabriel Hauche (Temperley, primera-nacional): +2
+- Juan Cruz Vega (Agropecuario, primera-nacional): +2
+- Mauricio Asenjo (Los Andes, primera-nacional): +1
+- Aarón Spetale (Quilmes, primera-nacional): +2
+- Matías Romero (Chaco For Ever, primera-nacional): +2
 - Axel Rodríguez (Godoy Cruz, primera-nacional): +1
-- Bruno Cabrera (San Martín Tucumán, primera-nacional): +2
-- Gabriel Hauche (Temperley, primera-nacional): +1
+- Facundo Ardiles (Estudiantes, primera-nacional): +1
+- Octavio Bianchi (Gimnasia y Esgrima, primera-nacional): +8
 - Rodrigo Monserrat (Colegiales, primera-nacional): +1
-- Vicente Poggi (Godoy Cruz, primera-nacional): +1
-- Francisco Molina (Gimnasia de Jujuy, primera-nacional): +1
-- Martiniano Moreno (Atlético Rafaela, primera-nacional): +1
-- Alexis Domínguez (Chacarita Juniors, primera-nacional): +1
-- Diego Becker (Tristan Suárez, primera-nacional): +1
-- Ian Vera (Estudiantes, primera-nacional): +2
-- Mauro Albertengo (Colegiales, primera-nacional): +1
-- Alejo Tabares (All Boys, primera-nacional): +4
-- Javier Martinez (Almirante Brown, primera-nacional): +4
-- Maximiliano Gutiérrez (Ciudad De Bolivar, primera-nacional): +4
+- Nazareno Solís (Deportivo Madryn, primera-nacional): +3
+- Cristian Menéndez (Gimnasia y Esgrima, primera-nacional): +7
+- Maximiliano Meléndez (Chacarita Juniors, primera-nacional): +1
+- Francisco Molina (Gimnasia y Esgrima, primera-nacional): +7
+- Joel Orlando (Almagro, primera-nacional): +1
+- Nacho Rodríguez (Atlanta, primera-nacional): +2
+- Nicolás Toloza (Colegiales, primera-nacional): +1
+- Santiago Sala (Güemes, primera-nacional): +2
+- Alejandro Gagliardi (Agropecuario, primera-nacional): +1
+- Abel Argañaraz (Gimnasia y Esgrima, primera-nacional): +5
+- Alejo Tabares (All Boys, primera-nacional): +1
+- Ezequiel Pacheco (Chaco For Ever, primera-nacional): +5
+- Federico Álvarez (Atlanta, primera-nacional): +1
+- Jeremías Puch (Atlanta, primera-nacional): +1
+- Juan Cruz Giacone (Deportivo Maipú, primera-nacional): +1
+- Juan Peinipil (Deportivo Madryn, primera-nacional): +1
+- Marcos Roseti (Midland, primera-nacional): +1
+- Mauro Cachi (Gimnasia y Esgrima, primera-nacional): +5
+- Agustín Toledo (Colón, primera-nacional): +4
+- David Gallardo (Gimnasia y Esgrima, primera-nacional): +4
+- Delfor Minervino (Gimnasia y Esgrima, primera-nacional): +4
+- Enzo Martínez (Almagro, primera-nacional): +4
+- Matías Flores (Midland, primera-nacional): +4
+- Nicolas Rinaldi (Gimnasia y Tiro, primera-nacional): +4
+- Enzo Gaggi (Chaco For Ever, primera-nacional): +4
+- Adam Bareiro (Boca Juniors, copa-argentina): +1
+- Alan Velasco (Boca Juniors, copa-argentina): +1
+- Cristian Tarragona (Unión, copa-argentina): +2
+- Renzo Tesuri (Atlético Tucumán, copa-argentina): +1
+- Sebastián Villa (Boca Juniors, copa-argentina): +2
+- Alexis Steimbach (Gimnasia y Esgrima La Plata, copa-argentina): +1
+- Benjamín Borasi (Sarmiento, copa-argentina): +1
+- Francisco Molina (Gimnasia y Esgrima, copa-argentina): +1
+- Franco Torres (Gimnasia y Esgrima La Plata, copa-argentina): +1
+- Leandro Lozano (Boca Juniors, copa-argentina): +1
+- Marco Iacobellis (Central Córdoba, copa-argentina): +1
+- Mateo Seoane (Gimnasia y Esgrima La Plata, copa-argentina): +1
+- Matias Vera (Central Córdoba, copa-argentina): +1
+- Mauro Cachi (Gimnasia y Esgrima, copa-argentina): +1
+- Maximiliano Casa (Gimnasia y Esgrima, copa-argentina): +1
+- Maximiliano Zalazar (Gimnasia y Esgrima La Plata, copa-argentina): +1
+- Nacho Fernández (Gimnasia y Esgrima La Plata, copa-argentina): +1
+- Nicolas Retamar (Platense, copa-argentina): +1
+- Pablo Magnin (Sarmiento, copa-argentina): +1
+- Renzo Giampaoli (Gimnasia y Esgrima La Plata, copa-argentina): +1
+- Santiago Ascacibar (Boca Juniors, copa-argentina): +1
+- Valentín Depietri (Talleres, copa-argentina): +1
+- Marcelo Torres (Gimnasia y Esgrima La Plata, copa-argentina): +1
+- Matías Sosa (Arsenal de Sarandí, primera-b-metro): +16
+- Jeremías Heidenreich (Comunicaciones, primera-b-metro): +16
+- Franco Romero (Deportivo Laferrere, primera-b-metro): +13
+- Máximo Guzmán (Sportivo Italiano, primera-b-metro): +13
+- Martín Giménez (Defensores Unidos, primera-b-metro): +13
+- Iván Sandoval (Deportivo Merlo, primera-b-metro): +12
+- Federico Aguirre (Camioneros, primera-b-metro): +11
+- Gonzalo Figueroa (Deportivo Armenio, primera-b-metro): +11
+- Maximo Blanco (Excursionistas, primera-b-metro): +10
+- Luca Franco (Arsenal de Sarandí, primera-b-metro): +10
+- Diego Aguirre (Argentino Merlo, primera-b-metro): +9
+- Gonzalo Gómez (Sportivo Dock Sud, primera-b-metro): +9
+- Matias De Jesús (Camioneros, primera-b-metro): +9
+- Rodrigo Salinas (Villa San Carlos, primera-b-metro): +9
+- Willian Giménez (Excursionistas, primera-b-metro): +9
+- Mauro Dávila (Deportivo Armenio, primera-b-metro): +8
+- Bruno Báez (Brown de Adrogué, primera-b-metro): +8
+- Jonathan Herrera (Deportivo Armenio, primera-b-metro): +8
+- Adrián Lugones (Villa San Carlos, primera-b-metro): +7
+- Alejandro Benitez (Deportivo Laferrere, primera-b-metro): +7
+- Gabriel Tellas (Excursionistas, primera-b-metro): +7
+- Kevin Ghigliazza (Sportivo Dock Sud, primera-b-metro): +7
+- Kevin Gimenez (Sportivo Italiano, primera-b-metro): +7
+- Matias Pólvera (Excursionistas, primera-b-metro): +7
+- Matias Samaniego (Talleres RE, primera-b-metro): +7
+- Rodrigo Hernández (Deportivo Merlo, primera-b-metro): +7
+- Rodrigo Velazquez (San Martín Burzaco, primera-b-metro): +7
+- Uriel La Roza (Arsenal de Sarandí, primera-b-metro): +7
+- Ignacio Serpa (undefined, primera-b-metro): +7
+- Ivo Kestler (Arsenal de Sarandí, primera-b-metro): +7
+- Joel Martínez (Argentino de Quilmes, primera-b-metro): +7
+- Tomás Ponzo (Villa Dalmine, primera-b-metro): +7
+- Braian Chávez (San Martín Burzaco, primera-b-metro): +7
+- Jonatan Moran (Deportivo Laferrere, primera-b-metro): +7
+- Sebastian Vivas (Sportivo Dock Sud, primera-b-metro): +7
+- Cristian Muñoz (Talleres RE, primera-b-metro): +6
+- Facundo Gomez (Sportivo Italiano, primera-b-metro): +6
+- Kevin Pavia (Villa San Carlos, primera-b-metro): +6
+- Nicolas Damiolini (Excursionistas, primera-b-metro): +6
+- Valentín Mancini (Real Pilar, primera-b-metro): +6
+- Alan Salvador (Argentino Merlo, primera-b-metro): +6
+- Ezequiel Ramírez (Comunicaciones, primera-b-metro): +6
+- Alcides Miranda (Ituzaingó, primera-b-metro): +6
+- Fernando Enrique (Talleres RE, primera-b-metro): +6
+- Cristian Rodriguez (Liniers, primera-b-metro): +5
+- Dylan Vergara (Real Pilar, primera-b-metro): +5
+- Enzo Diaz (UAI Urquiza, primera-b-metro): +5
+- Federico Martínez (Talleres RE, primera-b-metro): +5
+- Marcos Riquelme (Real Pilar, primera-b-metro): +5
+- Martín López (Flandria, primera-b-metro): +5
+- Martiniano Compagnucci (Argentino de Quilmes, primera-b-metro): +5
+- Mathias Crocco (Real Pilar, primera-b-metro): +5
+- Nazareno Diosquez (Flandria, primera-b-metro): +5
+- Rodrigo Acosta (Camioneros, primera-b-metro): +5
+- Thiago Coria (Liniers, primera-b-metro): +5
+- Benjamin Gimenez (Flandria, primera-b-metro): +5
+- Ignacio Huguenet (Camioneros, primera-b-metro): +5
+- Mariano Arango (Excursionistas, primera-b-metro): +5
+- Santiago Prim (Villa Dalmine, primera-b-metro): +5
+- Alejandro Ávalos (Excursionistas, primera-b-metro): +4
+- Brian Martin (Real Pilar, primera-b-metro): +4
+- Bruno Gauna (Liniers, primera-b-metro): +4
+- Diego Barrionuevo (Deportivo Armenio, primera-b-metro): +4
+- Emanuel Zagert (San Martín Burzaco, primera-b-metro): +4
+- Facundo Aguerre (Deportivo Merlo, primera-b-metro): +4
+- Franco Costa (Flandria, primera-b-metro): +4
+- Isaias Ciavarelli (Talleres RE, primera-b-metro): +4
+- Jeremías Denis (Deportivo Laferrere, primera-b-metro): +4
+- Lautaro Mena (Ituzaingó, primera-b-metro): +4
+- Leandro Guzmán (Argentino de Quilmes, primera-b-metro): +4
+- Leonel Barrios (Talleres RE, primera-b-metro): +4
+- Lucas Rebecchi (Deportivo Laferrere, primera-b-metro): +4
+- Matias Lucero (Arsenal de Sarandí, primera-b-metro): +4
+- Mirko Coronel (Camioneros, primera-b-metro): +4
+- Pablo Cortizo (Talleres RE, primera-b-metro): +4
+- Pablo López (Camioneros, primera-b-metro): +4
+- Sergio Modón (San Martín Burzaco, primera-b-metro): +4
+- Eloy Rodriguez (Real Pilar, primera-b-metro): +4
+- Luciano Brandán (Villa Dalmine, primera-b-metro): +4
+- Nicolas Moyano (Camioneros, primera-b-metro): +4
+- Pablo Ruiz (Comunicaciones, primera-b-metro): +4
+- Alan Espeche (Excursionistas, primera-b-metro): +3
+- Axel Guerra (Sportivo Italiano, primera-b-metro): +3
+- Bruno Villalba (Sportivo Dock Sud, primera-b-metro): +3
+- Cristian Broggi (Villa Dalmine, primera-b-metro): +3
+- Facundo Lando (Argentino de Quilmes, primera-b-metro): +3
+- Gonzalo Torres (Villa Dalmine, primera-b-metro): +3
+- Iván Álvarez (Sportivo Dock Sud, primera-b-metro): +3
+- Joaquin Ibañez (Comunicaciones, primera-b-metro): +3
+- Jonathan Maza (Ituzaingó, primera-b-metro): +3
+- Lucas Vallejo (Deportivo Merlo, primera-b-metro): +3
+- Nahuel Sica (Argentino Merlo, primera-b-metro): +3
+- Nicolás Gauna (San Martín Burzaco, primera-b-metro): +3
+- Roman Digion (Deportivo Laferrere, primera-b-metro): +3
+- Santiago Formichelli (Liniers, primera-b-metro): +3
+- Valentín Quevedo (Comunicaciones, primera-b-metro): +3
+- Ezequiel Melillo (Villa San Carlos, primera-b-metro): +3
+- Ignacio Colombini (Talleres RE, primera-b-metro): +3
+- Luciano Romero (Argentino Merlo, primera-b-metro): +3
+- Pablo Cáceres (Sportivo Italiano, primera-b-metro): +3
+- Miguel Merentiel (Boca Juniors, sudamericana): +2
+- Santiago Ascacibar (Boca Juniors, sudamericana): +1
+- Leandro Paredes (Boca Juniors, sudamericana): +1
